@@ -1,0 +1,1 @@
+Compilazione automatica: apri Actions su GitHub e scarica l'artifact SantaBros-debug-apk quando il workflow termina.
